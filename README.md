@@ -1,6 +1,8 @@
 # Bài 4: Thực hành cấu hình — Cài đặt Hybrid AI Runtime
 
-Dưới đây là các tệp cấu hình cho dự án Spring Boot sử dụng Spring AI với khả năng switch linh hoạt giữa Local (Ollama) và Cloud (OpenRouter).
+**Sinh viên thực hiện:** Đào Trọng Trí (Mã SV: PTIT062)
+
+Em xin nộp bài thực hành cấu hình cho dự án Spring Boot sử dụng Spring AI. Dưới đây là các tệp cấu hình em đã thiết lập để có khả năng chuyển đổi linh hoạt giữa Local (Ollama) và Cloud (OpenRouter).
 
 ## 1. `build.gradle` (Phần Dependencies & Spring AI BOM)
 Để hỗ trợ cả 2 môi trường, ta cần tải cả starter của Ollama và OpenAI.
